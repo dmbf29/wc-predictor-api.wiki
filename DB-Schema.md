@@ -1,3 +1,4 @@
+```
 <?xml version="1.0" encoding="utf-8" ?>
 <!-- SQL XML created by WWW SQL Designer, https://github.com/ondras/wwwsqldesigner/ -->
 <!-- Active URL: https://kitt.lewagon.com/db/1498 -->
@@ -612,3 +613,4 @@
 </key>
 </table>
 </sql>
+```
